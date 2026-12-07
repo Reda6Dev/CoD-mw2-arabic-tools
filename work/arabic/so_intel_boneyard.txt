@@ -1,0 +1,3 @@
+﻿// so_intel_boneyard.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+PMC_PMC_MAP=ماب
+SO_INTEL_BONEYARD_OBJ_EASY=استعد معلومات العدو من مقبرة الطائرات ثم أخل المكان.

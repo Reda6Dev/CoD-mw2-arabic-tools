@@ -1,0 +1,2 @@
+﻿// so_assault_oilrig.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+SO_ASSAULT_OILRIG_OBJ_MAIN=اقتل كل الأعداء دون إيذاء الرهائن

@@ -1,0 +1,6 @@
+﻿// so_sabotage_cliffhanger.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+SO_SABOTAGE_CLIFFHANGER_OBJ_REGULAR=تسلل وازرع المتفجرات بالأهداف.
+SO_SABOTAGE_CLIFFHANGER_OBJ_ESCAPE=ابتعد عن المجمع للإخلاء.
+SO_SABOTAGE_CLIFFHANGER_LEAVING_WHILE_INCOMPLETE_WARNING=تغادر دون زرع كل المتفجرات.
+SO_SABOTAGE_CLIFFHANGER_LEAVING_WHILE_INCOMPLETE=فشلت في زرع كل المتفجرات.
+SO_SABOTAGE_CLIFFHANGER_AA12_HELP=معلومات عملياتية\nسلاحك الأول هو بندقية AA12 الآلية الكاتمة وهي قاتلة عن قرب. احذر انتشارها الواسع وقصر مداها.

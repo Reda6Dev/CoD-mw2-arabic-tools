@@ -1,0 +1,4 @@
+﻿// so_showers_gulag.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+SO_SHOWERS_GULAG_OBJ_REGULAR=اهرب بأسرع ما يمكن.
+SO_SHOWERS_GULAG_OBJ_VETERAN=اهرب خلال 3 دقائق أو أقل.
+SO_SHOWERS_GULAG_NO_MERCY=لا تتراجع يا رفيق!

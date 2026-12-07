@@ -1,0 +1,2 @@
+﻿// so_escape_airport.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+SO_ESCAPE_AIRPORT_OBJ_REGULAR=اصمد أمام سلسلة كمائن واهرب من المطار.

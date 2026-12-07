@@ -1,0 +1,6 @@
+﻿// so_ac130_co_hunted.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+SO_AC130_CO_HUNTED_TIMER_EXPIRED_SPECOP=فشلت المهمة. انتهى الوقت.
+SO_AC130_CO_HUNTED_SPECOP_TIMER=الهدف خلال: 
+SO_AC130_CO_HUNTED_OBJ_EASY=بلغ الأمان خلال 3 دقائق و30 ثانية.
+SO_AC130_CO_HUNTED_OBJ_HARDENED=بلغ الأمان خلال 5 دقائق.
+SO_AC130_CO_HUNTED_OBJ_VETERAN=بلغ الأمان خلال 7 دقائق.

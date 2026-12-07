@@ -1,0 +1,12 @@
+﻿// so_killspree_favela.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+SO_KILLSPREE_FAVELA_OBJ_REGULAR=اقتل 30 عدوا.
+SO_KILLSPREE_FAVELA_OBJ_HARDENED=اقتل 40 عدوا.
+SO_KILLSPREE_FAVELA_OBJ_VETERAN=اقتل 50 عدوا.
+SO_KILLSPREE_FAVELA_MISSION_FAILED_CIVILIAN=عدد غير مقبول من الضحايا المدنيين.
+SO_KILLSPREE_FAVELA_MISSION_FAILED_LEAVING=غادرت موقعك. فشلت المهمة.
+SO_KILLSPREE_FAVELA_MISSION_FAILED_LEAVING_WARNING=تحذير! تغادر منطقة المهمة.
+SO_KILLSPREE_FAVELA_DONT_HARM_CIVILIAN=لا تؤذ المدنيين.
+SO_KILLSPREE_FAVELA_DONT_HARM_CIVILIAN_FINAL=تحذير أخير! لا تؤذ المدنيين.
+SO_KILLSPREE_FAVELA_CIVILIANS=قتلى المدنيين: 
+SO_KILLSPREE_FAVELA_KILLS_CIVILIANS=مدنيون قتلوا
+SO_KILLSPREE_FAVELA_KILLS_DOGS=كلاب مقتولة

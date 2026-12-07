@@ -1,0 +1,2 @@
+﻿// so_takeover_estate.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+SO_TAKEOVER_ESTATE_OBJ_EASY=اقتل 40 عدوا.

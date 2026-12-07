@@ -1,0 +1,2 @@
+﻿// so_juggernauts_favela.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+SO_JUGGERNAUTS_FAVELA_OBJ_EASY=اقتل العمالقة العشرة بالمتفجرات فقط.

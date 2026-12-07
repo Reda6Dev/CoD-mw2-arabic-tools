@@ -1,0 +1,8 @@
+﻿// so_defuse_favela_escape.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+SO_DEFUSE_FAVELA_ESCAPE_OBJ_BOMB_MARKET=فكك المتفجرات في سوق الحي.
+SO_DEFUSE_FAVELA_ESCAPE_DEFUSING=تفكيك...
+SO_DEFUSE_FAVELA_ESCAPE_DEFUSE_HINT=اضغط مطولا^3 &&1 ^7للتفكيك.
+SO_DEFUSE_FAVELA_ESCAPE_OBJ_BOMB_APARTMENT=فكك المتفجرات في شقة بالحي.
+SO_DEFUSE_FAVELA_ESCAPE_OBJ_BOMB_STORE=فكك المتفجرات في متجر الحي.
+SO_DEFUSE_FAVELA_ESCAPE_OBJ_TEXT=فكك
+SO_DEFUSE_FAVELA_ESCAPE_MISSION_FAILED_CIVILIAN=لا نقبل سقوط مدنيين. انتبه لنيرانك!

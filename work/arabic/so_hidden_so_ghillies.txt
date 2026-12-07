@@ -1,0 +1,10 @@
+﻿// so_hidden_so_ghillies.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+SO_HIDDEN_SO_GHILLIES_OBJ_REGULAR=بلغ نقطة الإخلاء بصبر وتخف.
+SO_HIDDEN_SO_GHILLIES_KILL_STEALTH=مثالي: 
+SO_HIDDEN_SO_GHILLIES_KILL_NOFIRE=جيد: 
+SO_HIDDEN_SO_GHILLIES_KILL_BASIC=متوسط: 
+SO_HIDDEN_SO_GHILLIES_HINT_TIME=اضغط للأعلى لعرض وقتك وقتلك.
+SO_HIDDEN_SO_GHILLIES_STAT_STEALTH=قتل مثالي
+SO_HIDDEN_SO_GHILLIES_STAT_NOFIRE=قتل جيد
+SO_HIDDEN_SO_GHILLIES_STAT_BASIC=قتل متوسط
+SO_HIDDEN_SO_GHILLIES_STAT_SKIPPED=لم يقتل

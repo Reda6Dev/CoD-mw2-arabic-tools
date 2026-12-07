@@ -1,0 +1,10 @@
+﻿// dc_whitehouse.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+DC_WHITEHOUSE_INTROSCREEN_1="فندق ويسكي"
+DC_WHITEHOUSE_INTROSCREEN_2=يوم 5 - 19:28:[{FAKE_INTRO_SECONDS:22}]
+DC_WHITEHOUSE_INTROSCREEN_3=الجندي ج. راميريز
+DC_WHITEHOUSE_INTROSCREEN_4=الكتيبة 1 من فوج الرينجرز 75
+DC_WHITEHOUSE_INTROSCREEN_5=واشنطن ديسي في أمريكا
+DC_WHITEHOUSE_OBJ_BREACH_WH=ادخل الجناح الغربي.
+DC_WHITEHOUSE_OBJ_DEPLOY_FLARE=انشر مشاعل خضراء على السطح.
+DC_WHITEHOUSE_FLARE_DEADQUOTE=فشلت في نشر المشاعل لوقف هامر داون.
+DC_WHITEHOUSE_OBJ_WHISKEY_HOTEL=اتبع فولي إلى فندق ويسكي.

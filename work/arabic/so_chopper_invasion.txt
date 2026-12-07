@@ -1,0 +1,6 @@
+﻿// so_chopper_invasion.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+SO_CHOPPER_INVASION_OBJ_REGULAR=التحق بشريكك عند نقطة الإخلاء.
+SO_CHOPPER_INVASION_HINT_ADS_SLOWDOWN=اضغط مطولا ^3[{+activate}]^7 لإبطاء المروحية.
+SO_CHOPPER_INVASION_OBJ_FINAL=توجه إلى المروحية.
+SO_CHOPPER_INVASION_DEADQUOTE_HINT1=يوفر مدفعي المروحية غطاء للقوات البرية.
+SO_CHOPPER_INVASION_DEADQUOTE_HINT2=التواصل أساسي. استخدم معالم لوصف مواقع العدو.

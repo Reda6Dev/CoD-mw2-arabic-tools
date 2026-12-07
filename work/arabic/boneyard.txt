@@ -1,0 +1,13 @@
+﻿// boneyard.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+BONEYARD_INTROSCREEN_LINE_1=عدو عدوي
+BONEYARD_INTROSCREEN_LINE_2=يوم 6 - [{FAKE_INTRO_TIME:16:03:21}]
+BONEYARD_INTROSCREEN_LINE_3=النقيب سوب ماكتافيش
+BONEYARD_INTROSCREEN_LINE_4=257 كم جنوب غرب قندهار في أفغانستان
+BONEYARD_INTROSCREEN_LINE_5=ساحة خردة المركبات 437
+BONEYARD_OBJ_RALLYPOINT=بلغ نقطة التجمع.
+BONEYARD_OBJ_RIDE=اركب UAZ.
+BONEYARD_DEADQUOTE_MOUNT=فشلت في ركوب مركبة الهرب.
+BONEYARD_OBJ_C130=اركب طائرة نيقولاي.
+BONEYARD_DEADQUOTE_CRASH=فشلت في السيطرة على المركبة.
+BONEYARD_DEADQUOTE_TAKEOFF=فشلت في اللحاق بالطائرة.
+BONEYARD_OBJ_RIDE_ICON=اركب

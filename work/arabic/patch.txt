@@ -1,0 +1,15 @@
+﻿// patch.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+NETWORK_OPEN=فتح
+NETWORK_MODERATE=متوسط
+NETWORK_STRICT=صارم
+NETWORK_YOURNATTYPE=نوع NAT لديك:
+NETWORK_MODERATEPARTYWARNING=نوع NAT لديك متوسط. هذا يعني أن اللاعبين قد يواجهون صعوبة في الاتصال بك والانضمام إلى مجموعتك.
+NETWORK_STRICTPARTYWARNING=نوع NAT لديك صارم. هذا يعني أنه من الصعب على اللاعبين الآخرين الاتصال بك - إذا دعوت أشخاصا فقد لا يتمكنون من الانضمام إلى مجموعتك.
+NETWORK_MODERATELOBBYWARNING=نوع NAT لديك متوسط. هذا يعني أن اللاعبين قد يواجهون صعوبة في الاتصال بك والانضمام إلى ردهة اللعب الخاصة بك.
+NETWORK_STRICTLOBBYWARNING=نوع NAT لديك صارم. هذا يعني أنه من الصعب على اللاعبين الآخرين الاتصال بك - إذا دعوت أشخاصا فقد لا يتمكنون من الانضمام إلى ردهة اللعب الخاصة بك.
+PATCH_DESC_BARRACKS=التحديات والأوسمة والخيارات.
+PATCH_INVALIDPASSWORD=كلمة مرور خاطئة.
+PATCH_PRESTIGE_RESET_WARNING2=الهيبة لها ثمن: كل ما فتحته بما في ذلك الأسلحة والخبرة والتحديات سيعاد ضبطه؛ سيتوجب عليك التلفيل مجددا لإعادة كسبها.\n\nفقط ألقابك والشعارات وقوائم التشغيل لن تتأثر.
+PATCH_PRESTIGE_RESET_WARNING1=ستستبدل جميع إنجازاتك مقابل رتبة هيبة. وستحصل على ألقاب وشعارات وتحديات جديدة إلى جانب أيقونة رتبتك الجديدة.\n\nسيرى اللاعبون الآخرون أيقونة رتبة الهيبة الجديدة في الانتظار واللعبة.
+PATCH_STRICTHINT=انتقل إلى ^2www.infinityward.com/nat^7 لفتح إعدادات NAT في الموجه وتحسين البحث.\n
+PATCH_STRICTHINT_COOP=قد يواجه اللاعبون الآخرون صعوبات في الاتصال بك. انتقل إلى ^2www.infinityward.com/nat^7 لفتح إعدادات NAT في الموجه.

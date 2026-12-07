@@ -1,0 +1,5 @@
+﻿// ending.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+CHAR_MUSEUM_DO_NOT_PRESS=لا تضغط ^3[{+activate}]^7
+CHAR_MUSEUM_LINE1="أمسية مع إنفينيتي وارد"
+CHAR_MUSEUM_LINE3=معرض Modern Warfare 2
+CHAR_MUSEUM_LINE4=إنسينو في كاليفورنيا

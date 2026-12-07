@@ -1,0 +1,6 @@
+﻿// so_forest_contingency.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+SO_FOREST_CONTINGENCY_OBJ_REGULAR=تجنب الدوريات وبلغ القرية بأمان.
+SO_FOREST_CONTINGENCY_PENALTY=عقوبة: 
+SO_FOREST_CONTINGENCY_EOG_SUMMARY_PENALTY_KILLS=عقوبة - قتل X 10
+SO_FOREST_CONTINGENCY_EOG_SUMMARY_PENALTY_STEALTH=عقوبة - انكشاف التخفي
+SO_FOREST_CONTINGENCY_EOG_SUMMARY_FINAL_TIME=وقت نهائي

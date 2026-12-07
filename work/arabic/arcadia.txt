@@ -1,0 +1,12 @@
+﻿// arcadia.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+ARCADIA_INTROSCREEN_LINE_1=الخروج
+ARCADIA_INTROSCREEN_LINE_2=يوم 4 - 18:51:[{FAKE_INTRO_SECONDS:28}]
+ARCADIA_INTROSCREEN_LINE_3=جيمس راميريز
+ARCADIA_INTROSCREEN_LINE_4=الكتيبة 1 من فوج رينجرز 75
+ARCADIA_INTROSCREEN_LINE_5=شمال شرق فرجينيا في أمريكا
+ARCADIA_OBJECTIVE_AA_GUNS=حدد ودمر مدافع الطائرات.
+ARCADIA_OBJECTIVE_BROOKMERE=اذهب إلى 4677 بروكمير.
+ARCADIA_OBJECTIVE_INTEL=خذ المعلومات من غرفة الذعر في 4677 بروكمير.
+ARCADIA_LASER_HINT=اضغط^3 [{+actionslot 4}] ^7لتحديد هدف سترايكر.\nاستخدم^3 [{+attack}] ^7لتأكيد الموقع.
+ARCADIA_LASER_HINT_GOLFCOURSE=اضغط^3 [{+actionslot 4}] ^7لتحديد مدافع الطائرات.\nاستخدم^3 [{+attack}] ^7لتأكيد المركبات.
+ARCADIA_PICK_UP_BRIEFCASE_HINT=اضغط مطولا ^3&&1^7 لحمل الحقيبة.

@@ -1,0 +1,2 @@
+﻿// so_crossing_so_bridge.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+SO_CROSSING_SO_BRIDGE_OBJECTIVE=بلغ نقطة الإخلاء حيا.

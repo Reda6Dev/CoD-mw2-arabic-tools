@@ -1,0 +1,16 @@
+﻿// airport.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+AIRPORT_LINE1=لا روسية
+AIRPORT_LINE2=يوم 3 - 08:40:[{FAKE_INTRO_SECONDS:32}]
+AIRPORT_LINE3=الجندي أول جوزيف آلن وأليكسي بورودين
+AIRPORT_LINE4=مطار زاخاييف الدولي
+AIRPORT_LINE5=موسكو في روسيا
+AIRPORT_OBJ_COVER=لا تكشف هويتك.
+AIRPORT_OBJ_TRUST=اكسب ثقة ماكاروف.
+AIRPORT_OBJ_COVER_TRUST=لا تكشف هويتك واكسب ثقة ماكاروف.
+AIRPORT_OBJ_GET_IN_VAN=اركب الشاحنة.
+AIRPORT_OBJ_COVER_COST=لا تكشف هويتك مهما كلف الأمر.
+AIRPORT_FAIL_BLEW_COVER_FIRE=كشفت هويتك... لا تطلق على فرقة ماكاروف.
+AIRPORT_FAIL_BLEW_COVER_WANDER=كشفت هويتك... أثبت ولاءك لماكاروف.
+AIRPORT_FAIL_POLICE_BARRICADE=تجنب حاجز الشرطة فالنيران كثيفة.
+AIRPORT_OBJ_TRUST_COST=اتبع ماكاروف.
+AIRPORT_EXPLODING_JET_ENGINE_DEATH=قتلك انفجار محرك الطائرة.\nالمحركات المشتعلة قد تنفجر.

@@ -1,0 +1,12 @@
+﻿// favela.ff  (translate the part after the first "=" ; keep ^1..^9 colours, \n, %s and [{...}] as they are)
+FAVELA_OBJ_REACH_TOP=قاتل إلى قمة الحي وأمسك روخاس.
+FAVELA_OBJ_CATCH_RUNNER=أمسك يدار روخاس حيا.
+FAVELA_OBJ_CAPTURE=أمسك
+FAVELA_KILLED_RUNNER=قتلته! أسقط يدار روخاس بلا قاتل.
+FAVELA_RUNNER_GOT_AWAY=هرب يدار روخاس!
+FAVELA_ROJAS_KILLED=قتلت روخاس. نريده حيا!
+FAVELA_INTROSCREEN_LINE_1="إسقاط"
+FAVELA_INTROSCREEN_LINE_2=يوم 4 - 15:08:[{FAKE_INTRO_SECONDS:16}]
+FAVELA_INTROSCREEN_LINE_3=الرقيب غاري 'روتش' ساندرسون
+FAVELA_INTROSCREEN_LINE_4=فرقة العمل 141
+FAVELA_INTROSCREEN_LINE_5=ريو، البرازيل
